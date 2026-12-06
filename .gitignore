@@ -1,0 +1,12 @@
+# Never commit chat exports, stats or community media
+WhatsApp Chat*
+_chat.txt
+**/raw/
+stats.json
+wrapped.config.json
+*.mp4
+*.mov
+node_modules/
+.hyperframes/
+__pycache__/
+.DS_Store

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "community-wrapped",
+  "description": "Spotify-Wrapped-style recap videos for communities, by Nimrod Fisher",
+  "owner": {
+    "name": "Nimrod Fisher",
+    "url": "https://github.com/nimrodfisher"
+  },
+  "plugins": [
+    {
+      "name": "community-wrapped-video",
+      "source": "./",
+      "strict": false,
+      "description": "Spotify-Wrapped-style recap video for a community or team, built from a WhatsApp chat export",
+      "version": "1.0.0",
+      "category": "content",
+      "tags": ["video", "wrapped", "whatsapp", "community", "hyperframes"],
+      "skills": ["./skills/community-wrapped-video"]
+    }
+  ]
+}
